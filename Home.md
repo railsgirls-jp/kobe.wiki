@@ -5,3 +5,4 @@
 
 ## RailsGirls Kobeメモ
 - [[issues]]
+- [[MailTemplete]]
