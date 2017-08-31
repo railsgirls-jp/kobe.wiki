@@ -1,18 +1,18 @@
-メールは現在担当者が個別対応。チームメンバにCCを入れて情報共有。 
-（次回からは，担当者がrailsgirlskobeのGmailアカウントから対応し，CCにチーム全員のアドレスを入れて情報共有すると，知見がrailsgirlskomeアカウントで継承されるので，そうしようかな。）
+メールは現在担当者が個別対応。チームメンバにCCを入れて情報共有。  
+（次回からは，担当者がRails GirlskobeのGmailアカウントから対応し，CCにチーム全員のアドレスを入れて情報共有すると，知見がRails Girlskomeアカウントで継承されるので，そうしようかな。）
 
 
 # ガールズ参加申し込み時
 
 ## 参加受付連絡
 
-件名：RailsGirls Kobe#＊＊ への申込ありがとうございます！
+件名：Rails Girls Kobe#＊＊ への申込ありがとうございます！
 
 ＊＊さん：
 
-RailsGirls Kobe Team の ＊＊です。
+Rails Girls Kobe Team の ＊＊です。
 
-RailsGirls Kobe#＊＊ へのお申込み、ありがとうございます！
+Rails Girls Kobe#＊＊ へのお申込み、ありがとうございます！
 
 会場の都合上、募集定員は ＊＊人前後を予定しており、
 もし申し込み人数が超過した場合は、抽選になります。
@@ -24,45 +24,45 @@ RailsGirls Kobe#＊＊ へのお申込み、ありがとうございます！
 もうしばらくお待ちくださいますようお願いいたします。
 
 では、ぜひ ＊＊月に会場でお会いできるように
-RailsGirls Kobe Team 一同願っております！
+Rails Girls Kobe Team 一同願っております！
 
 ## 参加受付連絡（別会場の紹介）
 
-件名：RailsGirls Kobe#＊＊ への申込ありがとうございます！
+件名：Rails Girls Kobe#＊＊ への申込ありがとうございます！
 
-＊＊さん、こんにちは！ RailsGirls Kobe Team の ＊＊です。
+＊＊さん、こんにちは！ Rails Girls Kobe Team の ＊＊です。
 
-＊＊開催のRailsGirls Kobe#＊＊についてですが、
+＊＊開催のRails Girls Kobe#＊＊についてですが、
 ＊＊さんに参加していただける運びとなりました！
 
 ところで、＊＊さんの普段の活動地は ＊＊ということですが、 
-実は、近々（＊＊月開催予定？）、＊＊で RailsGirls が開催されることになっております。
+実は、近々（＊＊月開催予定？）、＊＊で Rails Girls が開催されることになっております。
 （まだ公になってない情報なので、本情報はくれぐれも内密にお願いいたします。）
-（http://railsgirls.com/events.html に公開された時点で確定情報になります。）
+（http://Rails Girls.com/events.html に公開された時点で確定情報になります。）
 
 次回＊＊でのイベント参加確約はできないのですが、
-お近くのRailsGirlsへ参加する方が今後の活動がしやすいかもしれませんので、
-RailsGirls Kobeとしてはとても残念ですが、今回のお申込みをキャンセルすることも可能です。
-（RailsGirlsは初めての方が対象のため、参加は基本的に1回となってます。）
+お近くのRails Girlsへ参加する方が今後の活動がしやすいかもしれませんので、
+Rails Girls Kobeとしてはとても残念ですが、今回のお申込みをキャンセルすることも可能です。
+（Rails Girlsは初めての方が対象のため、参加は基本的に1回となってます。）
 
 という内部情報(?)をこっそりお耳に入れたうえで、改めて、
 ご参加の意思を、本メールにご返信いただけますでしょうか？
 
 お手間をとらせますが、どうぞご協力よろしくお願いいたします。
 
-よろしければ、RailsGirls Kobe Team一同、お会いできるのを楽しみにしております！
+よろしければ、Rails Girls Kobe Team一同、お会いできるのを楽しみにしております！
 
 
 # ガールズ参加可否連絡
 
 ## 参加通知
 
-件名：RailsGirlsKobe＊＊にご参加いただけます！【要返信】
+件名：Rails GirlsKobe＊＊にご参加いただけます！【要返信】
 
 ＊＊さん、こんにちは！
-RailsGirls Kobe Team の ＊＊ です。
+Rails Girls Kobe Team の ＊＊ です。
 
-＊＊開催のRailsGirlsKobe#＊＊についてですが、
+＊＊開催のRails GirlsKobe#＊＊についてですが、
 ＊＊さんに参加していただける運びとなりました！
 
 つきましては、参加意思の確認のため、
@@ -70,7 +70,7 @@ RailsGirls Kobe Team の ＊＊ です。
 
 ご返信をいただいた時点で，参加確定となります。
 
-それでは、RailsGirls Kobe Team一同、
+それでは、Rails Girls Kobe Team一同、
 お会いできるのを楽しみにしております！
 
 
@@ -81,16 +81,16 @@ RailsGirls Kobe Team の ＊＊ です。
 
 # コーチ参加確定
 
-件名：RailsGirls Kobe#＊＊ コーチ申し込みありがとうございます！
+件名：Rails Girls Kobe#＊＊ コーチ申し込みありがとうございます！
 
 ＊＊さん：
 
-RailsGirls Kobe Team の ＊＊です。
+Rails Girls Kobe Team の ＊＊です。
 
-RailsGirls Kobe#＊＊ コーチのお申込みありがとうございました！
+Rails Girls Kobe#＊＊ コーチのお申込みありがとうございました！
 
 本申し込みにステータスを変更し、
-facebook の 「RailsGirls Kobe#＊＊ スタッフ・コーチグループ」に招待いたします。
+facebook の 「Rails Girls Kobe#＊＊ スタッフ・コーチグループ」に招待いたします。
 どうぞご確認くださいませ。
 
 それでは＊＊、お目にかかれるのを楽しみにしております！
