@@ -98,7 +98,7 @@ facebook の 「Rails Girls Kobe#＊＊ スタッフ・コーチグループ」�
 
 # 詳細案内（開催の1週間程度前）
 
-件名：【Rails Girls Kobe 3rd】当日の集合時間などのお知らせ
+件名：【Rails Girls Kobe ＊＊】当日の集合時間などのお知らせ
 
 Rails Girls Kobe Team の ＊＊ です。
 
