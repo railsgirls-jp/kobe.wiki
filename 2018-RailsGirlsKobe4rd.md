@@ -12,7 +12,7 @@
 
 ## やること
  - [x] 会場探し
- - [ ] shout -> [#44](https://github.com/railsgirls-jp/kobe/issues/44)
+ - [x] shout -> [#44](https://github.com/railsgirls-jp/kobe/issues/44)
  - [x] 大まかな日程決定
  - [ ] Eventページ作成
  - [ ] ロゴ作成（まだの場合は#の入っていないやつを使う） -> Akiさん
