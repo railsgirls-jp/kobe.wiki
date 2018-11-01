@@ -12,5 +12,7 @@
 
 
 ## 備忘ログ
+2018/10/18 神戸市の人と打合せ@神戸市役所
+2018/10/11 会場候補下見@120Workplace
 2018/06/16 今年度のRailsGirls開催日を検討 [#43](https://github.com/railsgirls-jp/kobe/issues/43)  
  → 11月ごろ?
