@@ -79,7 +79,27 @@ Rails Girls Kobe Team の ＊＊ です。
 
 ## 不参加通知
 
-（残念ながらKobeではしたことない・・・） 
+件名：Rails Girls Kobe＊＊選考結果のご連絡
+
+＊＊さん、こんにちは！ Rails Girls Kobe Team の ＊＊ です。
+
+先日はRails Girls Kobe#＊に参加申し込みいただきありがとうございました。
+ありがたいことに定員を超えるご応募をいただき、
+選考の結果、誠に残念ではございますが、
+今回は参加を見合わせていただくことになりました。
+
+ご希望に添えず恐縮ですが、なにとぞご了承くださいますよう
+お願い申し上げます。
+
+今後も、各地でRails Girlsが開催されておりますし（http://railsgirls.jp/）
+Rails Girls Kobeも継続していきますので、
+ぜひ、下記をフォローしていただければうれしい限りです。
+Doorkeeper ⇒ https://railsgirls-kobe.doorkeeper.jp/
+Twitter ⇒ @railsgirlskobe
+Instagram ⇒ railsgirlskobe
+
+また＊＊さんにお会いできる機会があるように、Rails Girls Kobe Team一同、願っております。
+
 
 ## 返信督促
 
