@@ -8,4 +8,5 @@
 - [[EventTemplete]]
 - [[MessageTemplete]]
 - [[MailTemplete]]
+- [[Shout]]
 - [[過去ふりかえりまとめ]]
