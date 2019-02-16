@@ -5,6 +5,6 @@
 - [[2015.09.11-12-RailsGirlsKobe1st]]
 
 ## Rails Girls Kobe便利かもメモ
-- [[issues]]
+- [[EventTemplete]]
 - [[MailTemplete]]
 - [[過去ふりかえりまとめ]]
