@@ -6,7 +6,6 @@
 
 ## Rails Girls Kobe便利かもメモ
 - [[EventTemplete]]
-- [[MessageTemplete]]
 - [[MailTemplete]]
 - [[Shouts]]
 - [[過去ふりかえりまとめ]]
