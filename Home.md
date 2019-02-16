@@ -4,6 +4,7 @@
 - [[2016.11.04-05-RailsGirlsKobe2nd]]
 - [[2015.09.11-12-RailsGirlsKobe1st]]
 
-## Rails Girls Kobeteテンプレート
+## Rails Girls Kobe便利かもメモ
 - [[issues]]
 - [[MailTemplete]]
+- [[過去ふりかえりまとめ]]
